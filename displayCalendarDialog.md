@@ -2,3 +2,126 @@
 
 braintonikDialog.displayCalendarDialog( options )
 
+Display a calendar dialog. This function takes a single argument, options, which is a table that accepts a lot of parameters for a huge level of customization. Please note that some helpers functions are also available to format quickly the parameters to get quicker result.
+
+### GLOBAL PARAMETERS
+
+**overideBkInput** (optional)
+Boolean. If true then all touchs are intercepted and the app receive none. When this parameter is set, a default background is displayed for the whole screen as a black with transparency.
+
+**overideBkColor** (optional)  
+RGBA color table. The default value is { 0, 0, 0, 0.02 }. This parameter only works if overideBkInput is set.
+
+**top** (optional)  
+Number. Provide the top pixel where to display the dialog. Default is center
+
+**left** (optional)  
+Number. Provide the left pixel where to display the dialog. Default is center.
+
+**wDialog** (optional)  
+Number. Provide the height of your dialog. If you put a value to small the engine may have difficulty to display properly all components.  
+
+**hDialog** (optional)  
+Number. Provide the height of the dialog. If you put a value to small the engine may have difficulty to display properly all components.  
+
+**parent** (optional)  
+GroupObject. Display group in which to insert the dialog object.
+
+**xScreen** (optional)  
+Number. Define the x position of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**yScreen** (optional)  
+Number. Define the y position of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**wScreen** (optional)  
+Number. Define the width of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**hScreen** (optional)  
+Number. Define the height of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**overideBkEffect** (optional)  
+string. "Blur" or "b&w". The whole background will have either a Blur effect (gaussian) or a black and white effect. WARNING. On Android, due to restriction of how the OS handle some type of texture, it will be a little bit slower.
+
+### DIALOG PARAMETERS
+
+**monthTable** (optional)  
+Table. You can override the default table used by the calendar engine to provide your own full month strings. This let you also localize your dialog easily. Please make sure to always start with January.  
+    monthTableAbr = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sept", "Oct", "Nov", "Dec" }  
+
+**monthTableAbr** (optional)  
+Table. You can override the default table used by the calendar engine to provide your own abbreviation version of month strings. This let you also localize your dialog easily. Please make sure to always start with January.  
+    monthTable= { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" }
+
+**dayTable** (optional)  
+Table. You can override the default table used by the calendar engine to provide your own full day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday.  
+    dayTable = { "SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT" }
+
+**dayTableAbr** (optional)  
+Table. You can override the default table used by the calendar engine to provide your own abbreviation version of day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday.  
+    dayTableAbr = { "S", "M", "T", "W", "T", "F", "S" }  
+
+**shadowColor** (optional)  
+RGBA color table. The color of the shadow. If this item is specified, the shadowSize must also be specified. The shadow is always right bottom.
+
+**shadowSize** (optional)  
+Number. The size of the shadow. If this item is specified, the shadowColor must also be specified.
+
+
+IN CONSTRUCTION >>
+
+        --bkColor = { 1,1,1 }, -- optional
+        nextPreviousFont = native.systemFontBold, -- required
+        nextPreviousFontSize = 18, -- required
+        --prevNextButtonBkColor -- optional
+        --prevNextTextColor -- optional
+ 
+        
+       bkGradient = bkGradient,
+        bkDiagonalGradient = true,
+        
+        templateStyle = "classic-1", -- optional
+        --colorStyle = "grey", --"red", -- optional
+        --noMonthNavigation = true,
+        
+        shadowColor = {0,0,0,0.3 },
+        shadowSize = 5,
+    
+        monthHeightBar = 100, -- optional
+        monthHeightBarColor = { 1,1,1,0 },
+        
+        --hideTheYear = false,
+        monthNumberFont = native.systemFont, -- required
+        --monthNumberFontSize = 32, -- optional
+        
+        weekDayFont = native.systemFont, -- required
+        --weekDayFontSize = 14, -- optional
+        --weekDayHeightBar = 40, -- optional
+        weekDayHeightBarColor = { 1,1,1,0 }, -- optional
+        weekDayTextColor = { 1,1,1 }, -- optional
+        weekDayLineColor = { 1,1,1, 0 }, -- optional
+        
+        dateNumberFont = native.systemFont, -- required
+        
+
+        todayDateNumberColor = { 0,0,0 }, -- optional (color of the curent selected day)
+        
+        --dateBkUnderlineSelected = {1,1,1} -- optional only work if rectangle mode
+        dateSelectedAsCircle = true,
+        dateBkSelected = {1,1,1,0.2}, -- optional
+        -- dateBkColor -- optional (warning mean a rect is drawn)
+        --dateBkSeparator -- optional
+        --dateNumberFontSize = 14, -- optional
+        dateNumberColor = { 1,1,1 }, -- optional
+        
+        weekEndNumberColor = { 1,1,1 }, -- optional
+        notInMonthNumberColor = { 1,1,1,0.2 }, -- optional
+        dateBeforeTodayNumberColor = { 1,1,1, 0.2 }, -- optional
+        
+        --selectDays = "2017-5-18,2017-4-19",
+        buttonHandler = onClickDate,
+        
+        -- we want to overide the default screen
+        xScreen = xScreen,
+        yScreen = yScreen,
+        wScreen = wScreen,
+        hScreen = hScreen,
