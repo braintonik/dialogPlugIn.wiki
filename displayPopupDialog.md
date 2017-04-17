@@ -1,4 +1,4 @@
-[mockup](http://braintonik.com/wp-content/uploads/2017/04/mockupdialog.jpg)
+![mockup](http://braintonik.com/wp-content/uploads/2017/04/mockupdialog.jpg)
 
 ### braintonikDialog.displayPopupDialog( options )
 
