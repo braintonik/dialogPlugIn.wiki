@@ -124,7 +124,7 @@ Boolean. If true, the year will be hidden.
 **weekDayFont** (required)  
 String. Font used to display the week day string.  
 
-**weekDayFontSize ** (required)  
+**weekDayFontSize** (required)  
 Number. The size of the text in Corona content points. 
 
 **weekDayHeightBar** (optional)  
@@ -141,33 +141,48 @@ RGBA color table. The background color of the the line separator between the wee
 
 ### DAY SECTION PARAMETERS  
 
-        
- 
-        
+**dateNumberFont** (required)  
+String. Font used to display the day string.  
 
-        
-        dateNumberFont = native.systemFont, -- required
-        
+**dateNumberFontSize** (required)  
+Number. The size of the text in Corona content points.       
 
-        todayDateNumberColor = { 0,0,0 }, -- optional (color of the curent selected day)
+**dateBkColor** (optional)  
+RGBA color table. The background color of a date.  
+
+**dateBkSelected** (optional)  
+RGBA color table. The background color of a date when it is selected or touch.    
+
+**todayDateNumberColor** (optional)  
+RGBA color table. The color of the text of the current today's date.  
+
+**dateNumberColor** (optional)  
+RGBA color table. The color of the date text.  
+
+**weekEndNumberColor** (optional)  
+RGBA color table. The color of the weekend date text.  
+
+**notInMonthNumberColor** (optional)  
+RGBA color table. The color of the date text that are not in the current month but still display in the current month section.  
+
+**dateBeforeTodayNumberColor** (optional)  
+RGBA color table. The color of the date text for all date prior of today's date.  
+
+**dateBkUnderlineSelected** (optional)  
+RGBA color table. A small underline that show selection on top of the selected background dateBkSelected) field for a nicer visual. This option does not work in circle selection mode.  
+
+**dateSelectedAsCircle** (optional)  
+Boolean If true, then a circle is used to display selected date instead of a rectangle.  
         
-        --dateBkUnderlineSelected = {1,1,1} -- optional only work if rectangle mode
-        dateSelectedAsCircle = true,
-        dateBkSelected = {1,1,1,0.2}, -- optional
-        -- dateBkColor -- optional (warning mean a rect is drawn)
-        --dateBkSeparator -- optional
-        --dateNumberFontSize = 14, -- optional
-        dateNumberColor = { 1,1,1 }, -- optional
+**dateBkSeparator** (optional)  
+Number. A value used to introduce spacing around the date rectangle.  
+
+**selectDays** (optional)  
+String. You can have the calendar show already some selected date. Fill a series of date in a string that are comma separated without any space and without any padding '0' in the date.
         
-        weekEndNumberColor = { 1,1,1 }, -- optional
-        notInMonthNumberColor = { 1,1,1,0.2 }, -- optional
-        dateBeforeTodayNumberColor = { 1,1,1, 0.2 }, -- optional
+    selectDays = "2017-5-18,2017-4-19",
+
+### HANDLER PARAMETERS  
         
-        --selectDays = "2017-5-18,2017-4-19",
-        buttonHandler = onClickDate,
-        
-        -- we want to overide the default screen
-        xScreen = xScreen,
-        yScreen = yScreen,
-        wScreen = wScreen,
-        hScreen = hScreen,
+**buttonHandler** (optional)  
+Function. The callback method is called when a date have been selected. The callback receive the date with the following format : yyyy-mm-dd  
