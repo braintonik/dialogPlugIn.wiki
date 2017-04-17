@@ -1,8 +1,10 @@
+# braintonikDialog.displayPopupDialog( options )
+
 This function takes a single argument, options, which is a table that accepts a lot of parameters for a huge range of customization. Please note that helpers functions are also available to format quickly the parameters to get quicker result.
 
-GLOBAL PARAMETERS
+### GLOBAL PARAMETERS
 
-overideBkInput  (optional)
+**overideBkInput  **(optional)
 Boolean. If true then all touchs are intercepted and the app receive none. When this parameter is set, a default background is displayed for the whole screen as a black with transparency.
 
 overideBkColor (optional)
