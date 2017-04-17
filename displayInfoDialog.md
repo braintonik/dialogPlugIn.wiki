@@ -1,3 +1,5 @@
+![Mockup](http://braintonik.com/wp-content/uploads/2017/04/infoDialogExample1.jpg)
+
 ### braintonikDialog.displayInfoDialog( options )
 
 Display an informative dialog that support only one button and optional icon. This function takes a single argument, options, which is a table that accepts a lot of parameters for a huge level of customization. Please note that helpers functions are also available to format quickly the parameters to get quicker result.
