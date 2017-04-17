@@ -1,3 +1,25 @@
-The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/plugin/braintonik-dialog). 
+The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/plugin/braintonik-dialog) to handle the display of various type of dialogs. Many parameters can be customized for each type of dialog. 
 
-"plugin.braintonik-dialog"plugin can be used in your Corona project to display a dialog box. This plugin is highly customizable so you can have multiple buttons, titles, change colors, fonts and control the animation display.
+
+# Project Configuration
+
+**Corona Store Activation**
+
+In order to use this plugin, you must activate the plugin at the Corona Store.
+
+**SDK**
+
+When you build using the Corona Simulator, the server automatically takes care of integrating the plugin into your project.
+
+All you need to do is add an entry into a plugins table of your build.settings. The following is an example of a minimal build.settings file:
+
+`settings =
+    {
+        plugins =
+        {
+            ["plugin.braintonik-dialog"] =
+            {
+                publisherId = "com.braintonik",
+            },
+        },
+    }`
