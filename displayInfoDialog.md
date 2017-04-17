@@ -19,7 +19,7 @@ Number. Provide the top pixel where to display the dialog. Default is center
 Number. Provide the left pixel where to display the dialog. Default is center.
 
 **wDialog** (optional)  
-Number. Provide the height of your dialog. If you put a value to small the engine may have difficulty to display properly all components.  
+Number. Provide the width of your dialog. If you put a value to small the engine may have difficulty to display properly all components.  
 
 **hDialog** (optional)  
 Number. Provide the height of the dialog. If you put a value to small the engine may have difficulty to display properly all components.  
