@@ -46,7 +46,7 @@ Number. Default is none
 RGBA color table. The background color of the dialog. Default color is {1,1,1,1}
 
 **bkGradient** (optional)  
-GradientPaint. Replace the background color (bkColor) by a a gradient.
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Replace the background color (bkColor) by a a gradient.
 
 **bkDiagonalGradient** (optional)  
 Boolean. Force a dialog gradient if a bkGradient was provided
