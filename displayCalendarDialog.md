@@ -104,25 +104,47 @@ Boolean. If true, then the user will not be able to navigate to other months.
 
 ### MONTH SECTION PARAMETERS  
 
-        monthHeightBar = 100, -- optional
-        monthHeightBarColor = { 1,1,1,0 },
-       --hideTheYear = false,
-        monthNumberFont = native.systemFont, -- required
-        --monthNumberFontSize = 32, -- optional
+**monthHeightBar** (optional)  
+Number. The height of the monthly bar. The bar height is used against the hDialog value. Increase the hDialog if you want more space.  
+
+**monthHeightBarColor** (optional)  
+RGBA color table. The background color of the month bar.  
+
+**monthNumberFont** (required)  
+String. Font used to display the month string.  
+
+**monthNumberFontSize** (required)  
+Number. The size of the text in Corona content points.  
+
+**hideTheYear** (optional)  
+Boolean. If true, the year will be hidden.    
 
 ### WEEKDAY SECTION PARAMETERS  
+
+**weekDayFont** (required)  
+String. Font used to display the week day string.  
+
+**weekDayFontSize ** (required)  
+Number. The size of the text in Corona content points. 
+
+**weekDayHeightBar** (optional)  
+Number. The height of the weekdaybar. The bar height is used against the hDialog value. Increase the hDialog if you want more space. 
+
+**weekDayHeightBarColor** (optional)  
+RGBA color table. The background color of the weekday bar.  
+
+**weekDayTextColor** (optional)  
+RGBA color table. The background color of the weekday text.  
+
+**weekDayLineColor** (optional)  
+RGBA color table. The background color of the the line separator between the weekday and the date section.  
 
 ### DAY SECTION PARAMETERS  
 
         
  
         
-        weekDayFont = native.systemFont, -- required
-        --weekDayFontSize = 14, -- optional
-        --weekDayHeightBar = 40, -- optional
-        weekDayHeightBarColor = { 1,1,1,0 }, -- optional
-        weekDayTextColor = { 1,1,1 }, -- optional
-        weekDayLineColor = { 1,1,1, 0 }, -- optional
+
         
         dateNumberFont = native.systemFont, -- required
         
