@@ -70,32 +70,54 @@ RGBA color table. The color of the shadow. If this item is specified, the shadow
 **shadowSize** (optional)  
 Number. The size of the shadow. If this item is specified, the shadowColor must also be specified.
 
+bkColor (optional)
+RGBA color table. The background color of the dialog. Default color is {1,1,1,1}  
+
+bkGradient (optional)
+GradientPaint. Replace the background color (bkColor) by a a gradient.  
+
+bkDiagonalGradient (optional)
+Boolean. Force a dialog gradient if a bkGradient was provided  
+
+### NAVIGATION AND STYLE PARAMETERS
 
 IN CONSTRUCTION >>
 
-        --bkColor = { 1,1,1 }, -- optional
-        nextPreviousFont = native.systemFontBold, -- required
-        nextPreviousFontSize = 18, -- required
-        --prevNextButtonBkColor -- optional
-        --prevNextTextColor -- optional
- 
-        
-       bkGradient = bkGradient,
-        bkDiagonalGradient = true,
-        
-        templateStyle = "classic-1", -- optional
-        --colorStyle = "grey", --"red", -- optional
-        --noMonthNavigation = true,
-        
-        shadowColor = {0,0,0,0.3 },
-        shadowSize = 5,
-    
+nextPreviousFont (required)
+String. Font used to display the string '<' and '>'.  
+
+nextPreviousFontSize (required)
+Number. The size of the text in Corona content points.
+
+prevNextButtonBkColor (optional)
+RGBA color table. The background color of the previous and next button.
+
+prevNextTextColor (optional)
+RGBA color table. The text color of the previous and next button.
+
+templateStyle (optional)
+String. The name of template to display the calendar. Values are "classic", "classic-1", "classic-2".
+
+colorStyle (optional)
+String. The color scheme of your calendar. You can either use a value here or customize it manually. Values are "red", "grey", "allBlue" and "whiteBlue".  
+
+noMonthNavigation (optional)
+Boolean. If true, then the user will not be able to navigate to other months.     
+
+### MONTH SECTION PARAMETERS  
+
         monthHeightBar = 100, -- optional
         monthHeightBarColor = { 1,1,1,0 },
-        
-        --hideTheYear = false,
+       --hideTheYear = false,
         monthNumberFont = native.systemFont, -- required
         --monthNumberFontSize = 32, -- optional
+
+### WEEKDAY SECTION PARAMETERS  
+
+### DAY SECTION PARAMETERS  
+
+        
+ 
         
         weekDayFont = native.systemFont, -- required
         --weekDayFontSize = 14, -- optional
