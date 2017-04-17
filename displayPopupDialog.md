@@ -46,13 +46,13 @@ Number. Default is none
 RGBA color table. The background color of the dialog. Default color is {1,1,1,1}
 
 **bkGradient** (optional)  
-GradientPaint. Replace the background color (bkColor) by a a gradient.
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Replace the background color (bkColor) by a a gradient.
 
 **strokeColor** (optional)  
 RGBA color table. The color of the stroke. Default color is {0,0,0,0.5}
 
 **strokeGradient** (optional)  
-GradientPaint. Replace the stroke color (strokeColor) by a a gradient.
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Replace the stroke color (strokeColor) by a a gradient.
 
 **paddingLeftRight** (optional)  
 Number. Padding value used for all components, like title, text and buttons. Default value is 10 pixels.
