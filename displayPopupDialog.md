@@ -1,4 +1,4 @@
-**braintonikDialog.displayPopupDialog( options )**
+###braintonikDialog.displayPopupDialog( options )**
 
 This function takes a single argument, options, which is a table that accepts a lot of parameters for a huge range of customization. Please note that helpers functions are also available to format quickly the parameters to get quicker result.
 
