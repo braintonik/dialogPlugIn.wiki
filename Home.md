@@ -5,7 +5,7 @@ The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/p
 
 **Corona Store Activation**
 
-In order to use this plugin, you must activate the plugin at the Corona Store.
+In order to use this plugin, you must activate the plugin at the [Corona Store](https://marketplace.coronalabs.com/plugin/braintonik-dialog).
 
 **SDK**
 
