@@ -84,7 +84,7 @@ Boolean. Force a dialog gradient if a bkGradient was provided.
 **nextPreviousFont** (required)  
 String. Font used to display the string '<' and '>'.  
 
-**nextPreviousFontSize** (required)  
+**nextPreviousFontSize** (optional)  
 Number. The size of the text in Corona content points.  
 
 **prevNextButtonBkColor** (optional)  
@@ -113,7 +113,7 @@ RGBA color table. The background color of the month bar.
 **monthNumberFont** (required)  
 String. Font used to display the month string.  
 
-**monthNumberFontSize** (required)  
+**monthNumberFontSize** (optional)  
 Number. The size of the text in Corona content points.  
 
 **hideTheYear** (optional)  
@@ -124,7 +124,7 @@ Boolean. If true, the year will be hidden.
 **weekDayFont** (required)  
 String. Font used to display the week day string.  
 
-**weekDayFontSize** (required)  
+**weekDayFontSize** (optional)  
 Number. The size of the text in Corona content points. 
 
 **weekDayHeightBar** (optional)  
@@ -144,7 +144,7 @@ RGBA color table. The background color of the the line separator between the wee
 **dateNumberFont** (required)  
 String. Font used to display the day string.  
 
-**dateNumberFontSize** (required)  
+**dateNumberFontSize** (optional)  
 Number. The size of the text in Corona content points.       
 
 **dateBkColor** (optional)  
