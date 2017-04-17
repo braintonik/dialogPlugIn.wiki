@@ -6,6 +6,7 @@ local braintonikDialog = require "plugin.braintonik-dialog"
 # Functions
 [braintonikDialog.displayPopupDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayPopupDialog)  
 [braintonikDialog.displayInfoDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayInfoDialog)
+[braintonikDialog.applyOptionsFromTemplate( options )](https://github.com/braintonik/dialogPlugIn/wiki/applyOptionsFromTemplate) 
 
 # Project Configuration
 
