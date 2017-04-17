@@ -19,7 +19,7 @@ Number. Provide the top pixel where to display the dialog. Default is center
 Number. Provide the left pixel where to display the dialog. Default is center.
 
 **wDialog** (optional)  
-Number. Provide the height of your dialog. If you put a value to small the engine may have difficulty to display properly all components.  
+Number. Provide the width of your dialog. If you put a value to small the engine may have difficulty to display properly all components.  
 
 **hDialog** (optional)  
 Number. Provide the height of the dialog. If you put a value to small the engine may have difficulty to display properly all components.  
@@ -46,18 +46,22 @@ string. "Blur" or "b&w". The whole background will have either a Blur effect (ga
 
 **monthTable** (optional)  
 Table. You can override the default table used by the calendar engine to provide your own full month strings. This let you also localize your dialog easily. Please make sure to always start with January.  
+
     monthTableAbr = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sept", "Oct", "Nov", "Dec" }  
 
 **monthTableAbr** (optional)  
-Table. You can override the default table used by the calendar engine to provide your own abbreviation version of month strings. This let you also localize your dialog easily. Please make sure to always start with January.  
+Table. You can override the default table used by the calendar engine to provide your own abbreviation version of month strings. This let you also localize your dialog easily. Please make sure to always start with January. 
+ 
     monthTable= { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" }
 
 **dayTable** (optional)  
-Table. You can override the default table used by the calendar engine to provide your own full day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday.  
+Table. You can override the default table used by the calendar engine to provide your own full day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday. 
+ 
     dayTable = { "SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT" }
 
 **dayTableAbr** (optional)  
 Table. You can override the default table used by the calendar engine to provide your own abbreviation version of day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday.  
+
     dayTableAbr = { "S", "M", "T", "W", "T", "F", "S" }  
 
 **shadowColor** (optional)  
