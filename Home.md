@@ -8,6 +8,7 @@ local braintonikDialog = require "plugin.braintonik-dialog"
 [braintonikDialog.displayInfoDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayInfoDialog)  
 [braintonikDialog.applyOptionsFromTemplate( options )](https://github.com/braintonik/dialogPlugIn/wiki/applyOptionsFromTemplate)  
 [braintonikDialog.addTransition( options )](https://github.com/braintonik/dialogPlugIn/wiki/addTransition)  
+[braintonikDialog.addBackgroundOptions( options )](https://github.com/braintonik/dialogPlugIn/wiki/addBackgroundOptions)  
 
 # Project Configuration
 
