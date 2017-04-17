@@ -1,7 +1,7 @@
 The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/plugin/braintonik-dialog) to handle the display of various type of dialogs. Many parameters can be customized for each type of dialog. 
 
 # Syntax
-local braintonikDialog = require "plugin.braintonik-dialog"
+[local braintonikDialog = require "plugin.braintonik-dialog"](https://github.com/braintonik/dialogPlugIn/wiki/displayPopupDialog)
 
 # Functions
 
