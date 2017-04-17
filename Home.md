@@ -13,13 +13,14 @@ When you build using the Corona Simulator, the server automatically takes care o
 
 All you need to do is add an entry into a plugins table of your build.settings. The following is an example of a minimal build.settings file:
 
-`settings =
-    {
-        plugins =
-        {
-            ["plugin.braintonik-dialog"] =
-            {
-                publisherId = "com.braintonik",
-            },
-        },
-    }`
+
+`settings =`
+`    {`
+`        plugins =`
+`        {`
+`            ["plugin.braintonik-dialog"] =`
+`            {`
+`                publisherId = "com.braintonik",`
+`            },`
+`        },`
+`    }`
