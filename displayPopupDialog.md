@@ -10,165 +10,165 @@ Boolean. If true then all touchs are intercepted and the app receive none. When 
 **overideBkColor** (optional)  
 RGBA color table. The default value is { 0, 0, 0, 0.02 }. This parameter only works if overideBkInput is set.
 
-**top** (optional)
-
+**top** (optional)  
 Number. Provide the top pixel where to display the dialog. Default is center
 
-left (optional)
+**left** (optional)  
 Number. Provide the left pixel where to display the dialog. Default is center.
 
-parent (optional)
+**parent** (optional)  
 GroupObject. Display group in which to insert the dialog object.
 
-xScreen (optional)
+**xScreen** (optional)  
 Number. Define the x position of the display area. Useful, depending of the scaling mode you are using in Corona.
 
-yScreen (optional)
+**yScreen** (optional)  
 Number. Define the y position of the display area. Useful, depending of the scaling mode you are using in Corona.
 
-wScreen (optional)
+**wScreen** (optional)  
 Number. Define the width of the display area. Useful, depending of the scaling mode you are using in Corona.
 
-hScreen (optional)
+**hScreen** (optional)  
 Number. Define the height of the display area. Useful, depending of the scaling mode you are using in Corona.
 
-overideBkEffect (optional)
+**overideBkEffect** (optional)  
 string. "Blur" or "b&w". The whole background will have either a Blur effect (gaussian) or a black and white effect. WARNING. On Android, due to restriction of how the OS handle some type of texture, it will be a little bit slower.
 
-DIALOG PARAMETERS
+### DIALOG PARAMETERS
 
-cornerRadius (optional)
+**cornerRadius** (optional)  
 Number. If provided a rounded dialog box will be displayed, otherwise a rectangle is displayed.
 
-strokeWidth (optional)
+**strokeWidth** (optional)  
 Number. Default is none
 
-bkColor (optional)
+**bkColor** (optional)  
 RGBA color table. The background color of the dialog. Default color is {1,1,1,1}
 
-bkGradient (optional)
+**bkGradient** (optional)  
 GradientPaint. Replace the background color (bkColor) by a a gradient.
 
-strokeColor (optional)
+**strokeColor** (optional)  
 RGBA color table. The color of the stroke. Default color is {0,0,0,0.5}
 
-strokeGradient (optional)
+**strokeGradient** (optional)  
 GradientPaint. Replace the stroke color (strokeColor) by a a gradient.
 
-paddingLeftRight (optional)
+**paddingLeftRight** (optional)  
 Number. Padding value used for all components, like title, text and buttons. Default value is 10 pixels.
 
-shadowColor (optional)
+**shadowColor** (optional)  
 RGBA color table. The color of the shadow. If this item is specified, the shadowSize must also be specified. The shadow is always right bottom.
 
-shadowSize (optional)
+**shadowSize** (optional) 
 Number. The size of the shadow. If this item is specified, the shadowColor must also be specified.
 
-TITLE PARAMETERS
+### TITLE PARAMETERS
 
-titleString (optional)
+**titleString** (optional)  
 String. Text for the title.
 
-titleFont (required)
+**titleFont** (required)  
 String. Font used for the title.
 
-titleFontSize (required)
+**titleFontSize** (required)  
 Number. The size of the text in Corona content points.
 
-titleVerticalAlignment (optional)
+**titleVerticalAlignment** (optional)  
 String. This specifies the alignment of the title. Valid values are "left", "center", or "right". Default value is center.
 
-titleMinHeight (optional)
+**titleMinHeight** (optional)  
 Number. This specifies the minimum size of the title. Default value is the height of the title.
 
-titleHorizontalAlignment (optional)
+**titleHorizontalAlignment** (optional)  
 String. This specifies the alignment of the title. Valid values are "top", "middle", or "bottom". Default value is middle.
 
-titleColor (optional)
+**titleColor** (optional)  
 RGBA color table. -- Default color is {0,0,0,1}
 
-titleBkColor (optional)
+**titleBkColor** (optional)  
 RGBA color table. -- Default is none. A background color will be applied under the title.
 
-TEXT PARAMETERS
+### TEXT PARAMETERS
 
-textString (required)
+**textString** (required)  
 String. Text for the message to display.
 
-textFont (required)
+**textFont** (required)  
 String. Font used for the text
 
-textFontSize (required)
+**textFontSize** (required)  
 Number. The size of the text in Corona content points.
 
-textVerticalAlignment (optional)
+**textVerticalAlignment** (optional)  
 String. This specifies the alignment of the text. Valid values are "left", "center", or "right". Default value is center.
 
-textHorizontalAlignment(optional)
+**textHorizontalAlignment** (optional)  
 String. This specifies the alignment of the text. Valid values are "top", "middle", or "bottom". Default value is middle.
 
-textColor (optional)
+**textColor** (optional)  
 RGBA color table. -- Default color is {0,0,0,1}
 
-BUTTONS PARAMETERS
+### BUTTONS PARAMETERS
 
-buttonHandler (optional)
+**buttonHandle**r (optional)  
 Function. The callback method is called when a button is pressed. The callback receive the text of the clicked button.
 
-buttonFont (required)
+**buttonFont** (required)  
 String. Font used for the button label.
 
-buttonFontSize (required)
+**buttonFontSize** (required) 
 Number. The size of the text in Corona content points.
 
-buttonLabelColor (optional)
+**buttonLabelColor** (optional)  
 Table. Table of two RGBA color settings for the label, one each for the default and press. Default color is black.
 
-buttonLabelColor= { default={ 1, 1, 1 }, press={ 0, 0, 0, 0.5 } }
-buttonColor (optional)
+    buttonLabelColor= { default={ 1, 1, 1 }, press={ 0, 0, 0, 0.5 } }
 
+**buttonColor** (optional)  
 Table. Table of two RGBA color settings for the background, one each for the default and press. Default color is White.
 
-buttonBkColor= { default={ 1, 1, 1 }, press={ 0, 0, 0, 0.5 } }
-buttonStrokeColor (optional)
+    buttonBkColor= { default={ 1, 1, 1 }, press={ 0, 0, 0, 0.5 } }
+
+**buttonStrokeColor** (optional)  
 RGBA color table. Default color is black.
 
-buttonStrokeWidth (optional)
+**buttonStrokeWidth** (optional)  
 Number. The width of the button stroke in pixel. No stroke by default.
 
-buttonWidth (optional)
+**buttonWidth** (optional)  
 Number. The width in pixel of a button. Default is 60px.
 
-buttonHeight (optional)
+**buttonHeight** (optional)  
 Number. The height in pixel of a button. Default is 30px.
 
-buttonName (required)
+**buttonName** (required)  
 String table. Provide a series of button text string as a table. e.g { "Ok", "Cancel" }.  Up to 5 buttons can be provide.
 
-buttonAlignment (optional)
+**buttonAlignment** (optional)  
 String. This specifies the alignment of the button(s) Valid values are "left", "center", or "right". Default value is center.
 
-buttonCornerRadius (optional)
+**buttonCornerRadius** (optional)  
 Number. If provided a rounded dialog box will be displayed, otherwise a rectangle is displayed.
 
-TRANSITION IN PARAMETERS
+### TRANSITION IN PARAMETERS
 
-transitionIn (optional)
+**transitionIn** (optional)  
 String. The direction from where the dialog will appear. Options are "right", "left", "top", "bottom". Default is none
 
-easingIn (optional)
+**easingIn** (optional)  
 Function. Specifies the easing interpolation method. Default is easing.outExpo.
 
-timeIn(optional)
+**timeIn** (optional)  
 Number. The time of the transition. Default is 1000
 
-TRANSITION IN PARAMETERS
+### TRANSITION IN PARAMETERS
 
-transitionOut (optional)
+**transitionOut** (optional)  
 String. The direction to where the dialog will disappear. Options are "right", "left", "top", "bottom". Default is none
 
-easingOut (optional)
+**easingOut** (optional)  
 Function. Specifies the easing interpolation method. Default is easing.outExpo.
 
-timeOut (optional)
+**timeOut** (optional)  
 Number. The time of the transition. Default is 1000
