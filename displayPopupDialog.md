@@ -4,12 +4,10 @@ This function takes a single argument, options, which is a table that accepts a 
 
 ### GLOBAL PARAMETERS
 
-**overideBkInput** (optional)
-
+**overideBkInput** (optional)  
 Boolean. If true then all touchs are intercepted and the app receive none. When this parameter is set, a default background is displayed for the whole screen as a black with transparency.
 
-**overideBkColor** (optional)
-
+**overideBkColor** (optional)  
 RGBA color table. The default value is { 0, 0, 0, 0.02 }. This parameter only works if overideBkInput is set.
 
 **top** (optional)
