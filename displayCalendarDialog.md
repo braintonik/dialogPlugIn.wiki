@@ -47,12 +47,12 @@ string. "Blur" or "b&w". The whole background will have either a Blur effect (ga
 **monthTable** (optional)  
 Table. You can override the default table used by the calendar engine to provide your own full month strings. This let you also localize your dialog easily. Please make sure to always start with January.  
 
-    monthTableAbr = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sept", "Oct", "Nov", "Dec" }  
+    monthTable= { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" }
 
 **monthTableAbr** (optional)  
 Table. You can override the default table used by the calendar engine to provide your own abbreviation version of month strings. This let you also localize your dialog easily. Please make sure to always start with January. 
  
-    monthTable= { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" }
+    monthTableAbr = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sept", "Oct", "Nov", "Dec" }  
 
 **dayTable** (optional)  
 Table. You can override the default table used by the calendar engine to provide your own full day strings. This let you also localize your dialog easily. Please make sure to always start with Sunday. 
