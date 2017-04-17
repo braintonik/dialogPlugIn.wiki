@@ -70,38 +70,38 @@ RGBA color table. The color of the shadow. If this item is specified, the shadow
 **shadowSize** (optional)  
 Number. The size of the shadow. If this item is specified, the shadowColor must also be specified.
 
-bkColor (optional)
+**bkColor** (optional)
 RGBA color table. The background color of the dialog. Default color is {1,1,1,1}  
 
-bkGradient (optional)
+**bkGradient** (optional)
 GradientPaint. Replace the background color (bkColor) by a a gradient.  
 
-bkDiagonalGradient (optional)
-Boolean. Force a dialog gradient if a bkGradient was provided  
+**bkDiagonalGradient** (optional)
+Boolean. Force a dialog gradient if a bkGradient was provided.  
 
 ### NAVIGATION AND STYLE PARAMETERS
 
 IN CONSTRUCTION >>
 
-nextPreviousFont (required)
+**nextPreviousFont** (required)
 String. Font used to display the string '<' and '>'.  
 
-nextPreviousFontSize (required)
-Number. The size of the text in Corona content points.
+**nextPreviousFontSize** (required)
+Number. The size of the text in Corona content points.  
 
-prevNextButtonBkColor (optional)
-RGBA color table. The background color of the previous and next button.
+**prevNextButtonBkColor** (optional)
+RGBA color table. The background color of the previous and next button.  
 
-prevNextTextColor (optional)
-RGBA color table. The text color of the previous and next button.
+**prevNextTextColor** (optional)
+RGBA color table. The text color of the previous and next button.  
 
-templateStyle (optional)
-String. The name of template to display the calendar. Values are "classic", "classic-1", "classic-2".
+**templateStyle** (optional)
+String. The name of template to display the calendar. Values are "classic", "classic-1", "classic-2".  
 
-colorStyle (optional)
+**colorStyle** (optional)
 String. The color scheme of your calendar. You can either use a value here or customize it manually. Values are "red", "grey", "allBlue" and "whiteBlue".  
 
-noMonthNavigation (optional)
+**noMonthNavigation** (optional)
 Boolean. If true, then the user will not be able to navigate to other months.     
 
 ### MONTH SECTION PARAMETERS  
