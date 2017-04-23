@@ -8,7 +8,7 @@ Display a navigation dialog from the left or the right. This function takes a si
 
 ### GLOBAL PARAMETERS
 
-**appearsFrom ** (optional)  
+**appearsFrom** (optional)  
 String. Specify "left" or "right" from where you want the menu to appear.
 
 **wDialog** (optional)  
@@ -41,7 +41,7 @@ RGBA color table. The background color of the dialog. Default color is {1,1,1,1}
 **bkGradient** (optional)  
 GradientPaint. Replace the background color (bkColor) by a a gradient.  
 
-**bkDiagonalGradient ** (optional)  
+**bkDiagonalGradient** (optional)  
 Boolean. Force a dialog gradient if a bkGradient was provided. 
 
 
