@@ -46,6 +46,43 @@ Boolean. Force a dialog gradient if a bkGradient was provided.
 
 ### GENERAL LIST ITEM PARAMETERS
 
+**itemListJustify** (optional)  
+= "center", -- left, right, center -- optional defauklt is left  
+
+**itemListcenterSpacing** (optional)  
+
+**itemListFont**  (required)  
+String. Font used for the title.  
+
+**itemListFontSize** (required) 
+Number. The size of the text in Corona content points.
+
+**itemListBkColor** (optional) = { 1,1,1,1 } 
+RGBA color table.  
+
+**itemListBkSelectedColor** (optional)  
+RGBA color table. 
+
+**itemListTextColor** (optional)  
+RGBA color table. 
+
+**itemListTextSelectedColor** (optional)  
+RGBA color table. 
+
+**itemListIconColor** (optional)  
+RGBA color table.  
+
+**itemListIconSelectedColor** (optional)  
+RGBA color table.  
+
+**itemIconBaseDir** (optional)  
+Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory.  
+
+**itemList** 
+
+    itemList = { { name="", height = 20, fontSize = 16, height = 40 },
+               { iconFilename="Basket-WF.png", iconWidth = 32, iconHeight = 32, name="Cart", height = 70 },
+               }
 
 ### ITEM PARAMETERS
 
