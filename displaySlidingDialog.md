@@ -78,7 +78,8 @@ RGBA color table.
 **itemIconBaseDir** (optional)  
 Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory.  
 
-**itemList** 
+**itemList**  (required)  
+Table. Specify the list of items as shown in the sample below.
 
     itemList = { { name="", height = 20, fontSize = 16, height = 40 },
                { iconFilename="Basket-WF.png", iconWidth = 32, iconHeight = 32, name="Cart", height = 70 },
