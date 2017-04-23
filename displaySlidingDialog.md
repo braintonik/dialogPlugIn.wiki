@@ -44,7 +44,10 @@ GradientPaint. Replace the background color (bkColor) by a a gradient.
 **bkDiagonalGradient** (optional)  
 Boolean. Force a dialog gradient if a bkGradient was provided. 
 
+### GENERAL LIST ITEM PARAMETERS
 
+
+### ITEM PARAMETERS
 
 
 ### HANDLER PARAMETERS  
