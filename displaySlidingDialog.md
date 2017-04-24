@@ -114,8 +114,9 @@ textPadding
 iconPadding    
 justify
 centerSpacing    
-baseDir
+baseDir  
 
+    { iconFilename="Help.png", iconWidth = 48, iconHeight = 48, name="HELP", height = 100, justify = "center", fontSize=14, centerSpacing=10, bkNormal = {0.5,1,0.5}, iconColor={0,0.5,0}, labelNormal={0,0.5,0}, },  
 
 ### HANDLER PARAMETERS  
         
