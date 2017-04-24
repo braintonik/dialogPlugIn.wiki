@@ -59,14 +59,20 @@ Boolean. Used to add space between Text and Icon if ITEMLISTJUSTIFY is set to Ce
 **itemListHeight** (optional)  
 Number. Set the height of all items. Default is 30.
 
+**itemListTextMarginPadding** (optional but highly recommended)  
+Number. Distance in pixel between the menu and the text. Default is 10.  
+
+**itemListIconMarginPadding** (optional but highly recommended)  
+Number. Distance in pixel between the menu and the icon. Usually you will offset the text by the width of your largest icon for proper alignment. Default is 10.  
+
 **itemListFont**  (required)  
 String. Font used for the title.  
 
-**itemListFontSize** (required) 
-Number. The size of the text in Corona content points.
+**itemListFontSize** (required)  
+Number. The size of the text in Corona content points.  
 
-**itemListBkColor** (optional) = { 1,1,1,1 } 
-RGBA color table. Background color of all items. Default is {0,0,0,0}.
+**itemListBkColor** (optional)  
+RGBA color table. Background color of all items. Default is {0,0,0,0}.  
 
 **itemListBkSelectedColor** (optional)  
 RGBA color table. Background select color for all items. Default is {1,1,1,0.1}.
@@ -90,10 +96,11 @@ Constant. Specifies the base directory where filename is located. Please look at
 Table. Specify the list of items as shown in the sample below.
 
     itemList = { { name="", height = 20, fontSize = 16, height = 40 },
-               { iconFilename="Basket-WF.png", iconWidth = 32, iconHeight = 32, name="Cart", height = 70 },
+               { iconFilename="Basket-WF.png", iconWidth = 32, iconHeight = 32, name="Cart", height = 70, id = 1 },
                }
 
 ### ITEM PARAMETERS
+Almost all visual settings can also be override for each item. 
 
 
 ### HANDLER PARAMETERS  
