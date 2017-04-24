@@ -29,14 +29,11 @@ Number. Define the width of the display area. Useful, depending of the scaling m
 **hScreen** (optional)  
 Number. Define the height of the display area. Useful, depending of the scaling mode you are using in Corona.
 
-**overideBkEffect** (optional)  
-string. "Blur" or "b&w". The whole background will have either a Blur effect (gaussian) or a black and white effect. WARNING. On Android, due to restriction of how the OS handle some type of texture, it will be a little bit slower.
-
 **overideBkColor** (optional)  
-RGBA color table. The color of the overided background.
+RGBA color table. The color of the override background. Default is none.
 
 **bkColor** (optional)  
-RGBA color table. The background color of the dialog. Default color is {1,1,1,1}  
+RGBA color table. The background color of the sliding menu background. Default color is {0.2, 0.2, 0.2}  
 
 **bkGradient** (optional)  
 GradientPaint. Replace the background color (bkColor) by a a gradient.  
@@ -44,12 +41,23 @@ GradientPaint. Replace the background color (bkColor) by a a gradient.
 **bkDiagonalGradient** (optional)  
 Boolean. Force a dialog gradient if a bkGradient was provided. 
 
+**borderSize** (optional)  
+Number. Size in pixel of the menu edge border. Default is none.
+
+**borderColor** (optional)  
+RGBA color table. The background color of the sliding menu edge border. Default color is {0,0,0,0.5}  
+
+
 ### GENERAL LIST ITEM PARAMETERS
 
 **itemListJustify** (optional)  
-= "center", -- left, right, center -- optional defauklt is left  
+String. Select how the item will be justified in the menu. Values are Left, Right, Center. If Center is selected and the item combine Text and Image, then they are under each other. Default value is left.  
 
 **itemListcenterSpacing** (optional)  
+Boolean. Used to add space between Text and Icon if ITEMLISTJUSTIFY is set to Center. Default is 0.
+
+**itemListHeight** (optional)  
+Number. Set the height of all items. Default is 30.
 
 **itemListFont**  (required)  
 String. Font used for the title.  
@@ -58,22 +66,22 @@ String. Font used for the title.
 Number. The size of the text in Corona content points.
 
 **itemListBkColor** (optional) = { 1,1,1,1 } 
-RGBA color table.  
+RGBA color table. Background color of all items. Default is {0,0,0,0}.
 
 **itemListBkSelectedColor** (optional)  
-RGBA color table. 
+RGBA color table. Background select color for all items. Default is {1,1,1,0.1}.
 
 **itemListTextColor** (optional)  
-RGBA color table. 
+RGBA color table. Color of all text items. Default is {1,1,1,1}.
 
 **itemListTextSelectedColor** (optional)  
-RGBA color table. 
+RGBA color table. Color of selected text items. Default is {1,1,1,1}
 
 **itemListIconColor** (optional)  
-RGBA color table.  
+RGBA color table.  Colorize all icons. Default is none.
 
 **itemListIconSelectedColor** (optional)  
-RGBA color table.  
+RGBA color table. Colorize all selected icons. Default is none.
 
 **itemIconBaseDir** (optional)  
 Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory.  
