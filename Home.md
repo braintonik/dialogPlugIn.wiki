@@ -6,7 +6,8 @@ local braintonikDialog = require "plugin.braintonik-dialog"
 # Functions
 [braintonikDialog.displayPopupDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayPopupDialog)  
 [braintonikDialog.displayInfoDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayInfoDialog)  
-[braintonikDialog.displayCalendarDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayCalendarDialog)  
+[braintonikDialog.displayCalendarDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayCalendarDialog) 
+[braintonikDialog.displaySlidingDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displaySlidingDialog) 
 [braintonikDialog.applyOptionsFromTemplate( options )](https://github.com/braintonik/dialogPlugIn/wiki/applyOptionsFromTemplate)  
 [braintonikDialog.addTransition( options )](https://github.com/braintonik/dialogPlugIn/wiki/addTransition)  
 [braintonikDialog.addBackgroundOptions( options )](https://github.com/braintonik/dialogPlugIn/wiki/addBackgroundOptions)  
