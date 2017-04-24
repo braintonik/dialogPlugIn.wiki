@@ -102,19 +102,19 @@ Table. Specify the list of items as shown in the sample below.
 ### ITEM PARAMETERS
 Most visual parameters can also be override for each item for specific item visual look and feel. The following settings work exactly like the general item list settings. Please refer to the detail description for the item:
         
-*bkNormal  
-*bkSelected   
-*labelNormal  
-+labelSelected
-+iconColor
-+iconSelectedColor    
-+font
-+fontSize    
-+textPadding
-+iconPadding    
-+justify
-+centerSpacing    
-+baseDir
+bkNormal  
+bkSelected   
+labelNormal  
+labelSelected
+iconColor
+iconSelectedColor    
+font
+fontSize    
+textPadding
+iconPadding    
+justify
+centerSpacing    
+baseDir
 
 
 ### HANDLER PARAMETERS  
