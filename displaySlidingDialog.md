@@ -1,5 +1,3 @@
-# COMING SOON
-
 ![mokcup](http://braintonik.com/wp-content/uploads/2017/04/mockupSlidingMenu.jpg)
 
 ### braintonikDialog.displaySlidingDialog( options )
