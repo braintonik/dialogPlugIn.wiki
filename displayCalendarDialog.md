@@ -156,6 +156,10 @@ RGBA color table. The background color of a date when it is selected or touch.
 **todayDateNumberColor** (optional)  
 RGBA color table. The color of the text of the current today's date.  
 
+**todayDateNumberBkColor** (optional)  
+RGBA color table. The color of the background of the current today's date.  
+
+
 **dateNumberColor** (optional)  
 RGBA color table. The color of the date text.  
 
