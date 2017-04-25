@@ -110,6 +110,9 @@ Number. The height of the monthly bar. The bar height is used against the hDialo
 **monthHeightBarColor** (optional)  
 RGBA color table. The background color of the month bar.  
 
+**monthTextColor** (optional)  
+RGBA color table. The color of the text display in the month bar section.  
+
 **monthNumberFont** (required)  
 String. Font used to display the month string.  
 
