@@ -94,7 +94,7 @@ RGBA color table. The background color of the previous and next button.
 RGBA color table. The text color of the previous and next button.  
 
 **templateStyle** (optional)  
-String. The name of template to display the calendar. Values are "classic", "classic-1", "classic-2".  
+String. The name of template to display the calendar. Values are "classic", "classic-1", "classic-2" and "classic-3". Please note that "classic-3" give the ability to change year as well.
 
 **colorStyle** (optional)  
 String. The color scheme of your calendar. You can either use a value here or customize it manually. Values are "red", "grey", "allBlue" and "whiteBlue".  
@@ -185,7 +185,7 @@ Boolean If true, then a circle is used to display selected date instead of a rec
 Number. A value used to introduce spacing around the date rectangle.  
 
 **selectDays** (optional)  
-String. You can have the calendar show already some selected date. Fill a series of date in a string that are comma separated without any space and without any padding '0' in the date.
+String. You can have the calendar show already some selected date. Fill a series of date in a string that are comma separated with the following format : yyyy-mm-dd or yyyy-m-d.
         
     selectDays = "2017-5-18,2017-4-19",
 
