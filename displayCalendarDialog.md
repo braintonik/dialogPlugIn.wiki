@@ -87,6 +87,15 @@ String. Font used to display the string '<' and '>'.
 **nextPreviousFontSize** (optional)  
 Number. The size of the text in Corona content points.  
 
+**spaceBetweenPrevNextButton** (optional)  
+Number. Specify a space between the Previous and Next month button for the classic-1 style. Default is 0.  
+
+**prevNextButtonWidth** (optional)  
+Number. Specify the width of the Previous and Next month button.
+
+**prevNextButtonHeight** (optional)  
+Number. Specify the height of the Previous and Next month button.  
+
 **prevNextButtonBkColor** (optional)  
 RGBA color table. The background color of the previous and next button.  
 
