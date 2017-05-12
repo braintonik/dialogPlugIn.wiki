@@ -120,3 +120,19 @@ baseDir
         
 **buttonHandler** (optional)  
 Function. The callback method is called when a date have been selected. The callback receive the id associated with the item.
+
+### TRANSITION IN PARAMETERS
+
+**easingIn** (optional)  
+Function. Specifies the easing interpolation method. Default is easing.outExpo.
+
+**timeIn** (optional)  
+Number. The time of the transition. Default is 1000
+
+### TRANSITION IN PARAMETERS
+
+**easingOut** (optional)  
+Function. Specifies the easing interpolation method. Default is easing.outExpo.
+
+**timeOut** (optional)  
+Number. The time of the transition. Default is 1000
