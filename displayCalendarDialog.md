@@ -202,3 +202,25 @@ String. You can have the calendar show already some selected date. Fill a series
         
 **buttonHandler** (optional)  
 Function. The callback method is called when a date have been selected. The callback receive the date with the following format : yyyy-mm-dd  
+
+### TRANSITION IN PARAMETERS
+
+**transitionIn** (optional)  
+String. The direction from where the dialog will appear. Options are "right", "left", "top", "bottom". Default is none
+
+**easingIn** (optional)  
+Function. Specifies the easing interpolation method. Default is easing.outExpo.
+
+**timeIn** (optional)  
+Number. The time of the transition. Default is 1000
+
+### TRANSITION IN PARAMETERS
+
+**transitionOut** (optional)  
+String. The direction to where the dialog will disappear. Options are "right", "left", "top", "bottom". Default is none
+
+**easingOut** (optional)  
+Function. Specifies the easing interpolation method. Default is easing.outExpo.
+
+**timeOut** (optional)  
+Number. The time of the transition. Default is 1000
