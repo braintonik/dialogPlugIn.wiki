@@ -84,9 +84,10 @@ Number. The size of the button label in Corona content points.
 **managePageFct** (optional)  
 Function. The callback method is called when a a custom page is created.
 
-    local pageHandlerFct( status, pageNumber, width, height, closeFct )
+    local pageHandlerFct( status, pageGroup, pageNumber, width, height, closeFct )
 
       -- status : "create"
+      -- pageGroup : display group parent where to create your object. Make sure that no objects are created within negative X or Y or unpredictable result will appear.
       -- page number : The page to be created
       -- width : the width of the page
       -- height : the height of the page
