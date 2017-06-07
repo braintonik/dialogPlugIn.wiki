@@ -48,7 +48,35 @@ Value. Radius in pixel of the dot circle to identify a page. Default is 26 pixel
 Value. Space in pixel between all dots. Default is 5 pixels.  
 
 **dotColor** (optional)  
-RGBA color table. Default is black.  
+RGBA color table. Color of the circle. Default is black.  
 
 **dotBottomPadding** (optional)  
 Value. Distance of the dot from the bottom of the carousel in pixel. Default is 10 pixels.  
+
+### CLOSE BUTTON PARAMETERS  
+
+**closeButtonLabel** = "CLOSE",
+String. The name of the close button. If not name are provided, then no close button are shown.
+
+**closeButtonHeight** = 100, -- optional default is 40
+Value. Height of the close button. The height is taken from the whole height of the carousel. Default is 30 pixels.
+
+**closeButtonLabelNormal** (optional)  
+RGBA color table. Color of the close button label. Default is black.  
+
+**closeButtonLabelSelected** (optional)  
+RGBA color table. Color of the close button label when selected. Default is black.  
+
+**closeButtonBkNormal** (optional)  
+RGBA color table. Color of the button background. Default is White.  
+
+**closeButtonBkSelected** (optional)  
+RGBA color table. Color of the button background when selected. Default is White with a small transparent alpha.  
+
+**closeButtonFont** (required)  
+String. Font used for the button label.  
+
+**closeButtonFontSize** (required)
+Number. The size of the button label in Corona content points. 
+        
+
