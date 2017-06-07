@@ -33,5 +33,22 @@ Number. Define the height of the display area. Useful, depending of the scaling 
 **overideBkColor** (optional)  
 RGBA color table. The color of the override background. Default is none.
 
+**closeIfClickOutside** (optional)
+Boolean. If TRUE, the user will be able to close the carousel by clicking outside of the carousel dialog. Default is false.
+
 **bkColor** (optional)  
 RGBA color table. The background color of the carousel background. Default color is black. 
+
+### PAGE DOTS PARAMETERS  
+
+**dotCircleSize** (optional)  
+Value. Radius in pixel of the dot circle to identify a page. Default is 26 pixels.  
+
+**dotSpacing** (optional)  
+Value. Space in pixel between all dots. Default is 5 pixels.  
+
+**dotColor** (optional)  
+RGBA color table. Default is black.  
+
+**dotBottomPadding** (optional)  
+Value. Distance of the dot from the bottom of the carousel in pixel. Default is 10 pixels.  
