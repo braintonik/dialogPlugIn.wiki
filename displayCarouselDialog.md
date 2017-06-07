@@ -84,8 +84,13 @@ Number. The size of the button label in Corona content points.
 **managePageFct** (optional)  
 Function. The callback method is called when a a custom page is created.
 
-`    local pageHandlerFct( status, pageNumber, width, height, closeFct ) 
-         
-`
+    local pageHandlerFct( status, pageNumber, width, height, closeFct )
+
+      -- status : "create"
+      -- page number : The page to be created
+      -- width : the width of the page
+      -- height : the height of the page
+      -- closeFct : A method that you can call to close the carousel.         
+
 
 
