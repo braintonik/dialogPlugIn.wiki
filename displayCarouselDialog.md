@@ -82,4 +82,10 @@ Number. The size of the button label in Corona content points.
 ### PAGE CALLBACK PARAMETERS         
 
 **managePageFct** (optional)  
-Function. The callback method is called when a a custom page is created. 
+Function. The callback method is called when a a custom page is created.
+
+`    local pageHandlerFct( status, pageNumber, width, height, closeFct ) 
+         
+`
+
+
