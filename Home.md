@@ -4,6 +4,7 @@ The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/p
 local braintonikDialog = require "plugin.braintonik-dialog"
 
 # Functions
+[braintonikDialog.displayCarouselDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayCarouselDialog) 
 [braintonikDialog.displayPopupDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayPopupDialog)  
 [braintonikDialog.displayInfoDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayInfoDialog)  
 [braintonikDialog.displayCalendarDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayCalendarDialog)  
