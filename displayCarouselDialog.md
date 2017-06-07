@@ -55,11 +55,11 @@ Value. Distance of the dot from the bottom of the carousel in pixel. Default is 
 
 ### CLOSE BUTTON PARAMETERS  
 
-**closeButtonLabel** = "CLOSE",
-String. The name of the close button. If not name are provided, then no close button are shown.
+**closeButtonLabel** (optional)  
+String. The name of the close button. If not name are provided, then no close button are shown.  
 
-**closeButtonHeight** = 100, -- optional default is 40
-Value. Height of the close button. The height is taken from the whole height of the carousel. Default is 30 pixels.
+**closeButtonHeight** (optional)  
+Value. Height of the close button. The height is taken from the whole height of the carousel. Default is 30 pixels.  
 
 **closeButtonLabelNormal** (optional)  
 RGBA color table. Color of the close button label. Default is black.  
