@@ -78,5 +78,8 @@ String. Font used for the button label.
 
 **closeButtonFontSize** (required)
 Number. The size of the button label in Corona content points. 
-        
 
+### PAGE CALLBACK PARAMETERS         
+
+**managePageFct** (optional)  
+Function. The callback method is called when a a custom page is created. 
