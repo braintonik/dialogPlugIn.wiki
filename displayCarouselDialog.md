@@ -1,5 +1,4 @@
-# IN ALPHA
-Parameters can change without notice
+# IN ALPHA : Parameters can change without notice
 
 ### braintonikDialog.displayCarouselDialog( options )
 
@@ -18,3 +17,21 @@ Number. Provide the width of your dialog. If you put a value to small the engine
 
 **hDialog** (optional)  
 Number. Provide the width of your dialog. If you put a value to small the engine may have difficulty to display properly all components. The carousel is always centered.  
+
+**xScreen** (optional)  
+Number. Define the x position of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**yScreen** (optional)  
+Number. Define the y position of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**wScreen** (optional)  
+Number. Define the width of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**hScreen** (optional)  
+Number. Define the height of the display area. Useful, depending of the scaling mode you are using in Corona.
+
+**overideBkColor** (optional)  
+RGBA color table. The color of the override background. Default is none.
+
+**bkColor** (optional)  
+RGBA color table. The background color of the carousel background. Default color is black. 
