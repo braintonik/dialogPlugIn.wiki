@@ -119,7 +119,10 @@ RGBA color table. -- Default color is {0,0,0,1}
 
 ### BUTTONS PARAMETERS
 
-**buttonHandle**r (optional)  
+**buttonOrientation** (optional)  
+String. Specify if you want your buttons to be displayed horizontally ("horizontal") or vertically ("vertical"). Default is horizontal.  
+
+**buttonHandler** (optional)  
 Function. The callback method is called when a button is pressed. The callback receive the text of the clicked button.
 
 **buttonFont** (required)  
