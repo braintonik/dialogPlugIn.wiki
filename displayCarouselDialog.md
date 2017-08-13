@@ -113,7 +113,7 @@ This template display an image in the carousel page.
 
   ***imageDisplay*** (optional)  
   String. Either "bestFit" or "maximize" (default)  
-  ***imageFileName *** (required)
+  ***imageFileName*** (required)
   String. Filename of the image to create.  
   ***imageFileNameBaseDir*** (optional)  
   Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory. 
@@ -122,9 +122,41 @@ This template display an image in the carousel page.
 
 ***
 
-
 **template = "title+text"** (optional)  
+This template display a title and text.  
+***title***  
+String. The title.  
+***text***  
+String. The text.  
+***titlePHeight***  
+Number. The percentage ratio to used for the title area.  
+***titleFont***  
+String. Font used for the title.  
+***titleFontSize***  
+Number. The size of the text in Corona content points.   
+***textFont***  
+String. Font used for the text.  
+***textFontSize***  
+Number. The size of the text in Corona content points.   
+***textPHeight***  
+Number. The percentage ratio to used for the text area.  
+***padding***  
+Number. Padding to used around the carousel page.  
+  ***bkColor*** (optional)  
+  RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
+
+***
 
 **template = "icon+title+text"** (optional)  
+This template display an icon (top), a title and then a text.
+
+  ***bkColor*** (optional)  
+  RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
+
+***
 
 **template = "custom"** (optional)  
+This template create a custom page. When the custom page is created, your callback is callback so you construct the page the way you want.
+
+  ***bkColor*** (optional)  
+  RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
