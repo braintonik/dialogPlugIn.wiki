@@ -1,5 +1,3 @@
-# IN ALPHA : Parameters can change without notice
-
 ### braintonikDialog.displayCarouselDialog( options )
 
 Display a carousel dialog from the left or the right. This function takes a single argument, options, which is a table that accepts a lot of parameters for a huge level of customization.
@@ -93,5 +91,29 @@ Function. The callback method is called when a a custom page is created.
       -- height : the height of the page
       -- closeFct : A method that you can call to close the carousel.         
 
+### PAGE PARAMETERS
 
+**itemList** (required)  
+Table. List of carousel pages that will be created.  
 
+    itemList = { 
+        { template = "image", imageDisplay="bestFit", imageFileName = "carouselImg.jpg", bkColor = {1,1,1} },
+        { template = "image", imageDisplay="maximize", imageFileName = "carouselImg.jpg" },
+        { template = "title+text", title="Lorem ipsum", text="Cenean et iaculis quam. Morbi tincidunt finibus dui et dignissim.", titlePHeight = 60, titleFontSize = 24, textFontSize = 16, textPHeight = 40, padding = 20 },
+        { template = "icon+title+text", title="Page 3 ", text="Cenean et iaculis quam. Morbi tincidunt finibus dui et dignissim.", titlePHeight = 0, titleFontSize = 24, textFontSize = 16, textPHeight = 25, padding = 20, iconPHeight = 50, iconFileName = "head.png" , iconWidth = 96, iconHeight = 96}, -- iconFileNameBaseDir
+        { template = "custom" },
+    },  
+
+### PAGEITEM PARAMETERS  
+
+Each page item of list support multiple parameters depending of the page template.  
+
+**template = "image"** (optional)  
+This template display an image in the carousel page.
+***imageDisplay*** (optional)  
+
+**template = "title+text"** (optional)  
+
+**template = "icon+title+text"** (optional)  
+
+**template = "custom"** (optional)  
