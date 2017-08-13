@@ -110,6 +110,7 @@ Each page item of list support multiple parameters depending of the page templat
 
 **template = "image"** (optional)  
 This template display an image in the carousel page.  
+
   ***imageDisplay*** (optional)  
   String. Either "bestFit" or "maximize" (default)  
   ***imageFileName *** (required)
@@ -118,7 +119,9 @@ This template display an image in the carousel page.
   Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory. 
   ***bkColor*** (optional)  
   RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
-   
+
+***
+
 
 **template = "title+text"** (optional)  
 
