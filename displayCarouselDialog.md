@@ -124,35 +124,61 @@ This template display an image in the carousel page.
 
 **template = "title+text"** (optional)  
 This template display a title and text.  
-***title***  
+***title***  (required)  
 String. The title.  
-***text***  
+***text***  (required)  
 String. The text.  
-***titlePHeight***  
+***titlePHeight***  (optional)  
 Number. The percentage ratio to used for the title area.  
-***titleFont***  
+***titleFont***  (required)  
 String. Font used for the title.  
-***titleFontSize***  
+***titleFontSize***  (required)  
 Number. The size of the text in Corona content points.   
-***textFont***  
+***textFont***  (required)  
 String. Font used for the text.  
-***textFontSize***  
+***textFontSize***  (required)  
 Number. The size of the text in Corona content points.   
-***textPHeight***  
+***textPHeight***  (optional)  
 Number. The percentage ratio to used for the text area.  
-***padding***  
+***padding***  (optional)  
 Number. Padding to used around the carousel page.  
   ***bkColor*** (optional)  
-  RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
+  RGB Table. Color of the background.
 
 ***
 
 **template = "icon+title+text"** (optional)  
 This template display an icon (top), a title and then a text.
-
-  ***bkColor*** (optional)  
-  RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
-
+***title***  (required)  
+String. The title.  
+***text***  (required)  
+String. The text.  
+***titlePHeight***  (optional)  
+Number. The percentage ratio to used for the title area.  
+***titleFont***  (required)  
+String. Font used for the title.  
+***titleFontSize***  (required)  
+Number. The size of the text in Corona content points.   
+***textFont***  (required)  
+String. Font used for the text.  
+***textFontSize***  (required)  
+Number. The size of the text in Corona content points.   
+***textPHeight***  (optional)  
+Number. The percentage ratio to used for the text area.  
+***padding***  (optional)  
+Number. Padding to used around the carousel page.  
+***bkColor*** (optional)  
+RGB Table. Color of the background.
+***iconPHeight***  (required)  
+Number. The percentage ratio to used for the icon area.  
+***iconFileName***  (required)  
+String. Filename of the icon to create.  
+***iconWidth***  (required)  
+Number. Width of the icon to create.  
+***iconHeight***  (required)  
+Number. Height of the icon to create.  
+***iconFileNameBaseDir***  (required)  
+Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory. 
 ***
 
 **template = "custom"** (optional)  
