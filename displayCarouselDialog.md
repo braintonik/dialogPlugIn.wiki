@@ -79,7 +79,7 @@ String. Font used for the button label.
 **closeButtonFontSize** (required)
 Number. The size of the button label in Corona content points. 
 
-***buttonHandler*** (optional)  
+**buttonHandler** (optional)  
 Function. The callback method is called when the user touch the close button. The callback receive the page as a parameter so you know which page the user was on before closing.  
 
 ### PAGE CALLBACK PARAMETERS         
