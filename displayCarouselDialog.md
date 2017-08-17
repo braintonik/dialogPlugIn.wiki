@@ -79,6 +79,9 @@ String. Font used for the button label.
 **closeButtonFontSize** (required)
 Number. The size of the button label in Corona content points. 
 
+***buttonHandler*** (optional)  
+Function. The callback method is called when the user touch the close button. The callback receive the page as a parameter so you know which page the user was on before closing.  
+
 ### PAGE CALLBACK PARAMETERS         
 
 **managePageFct** (optional)  
@@ -119,6 +122,8 @@ This template display an image in the carousel page.
   String. Filename of the image to create.  
   ***imageFileNameBaseDir*** (optional)  
   Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory. 
+***imgCloseCallback*** (optional)  
+Function. The callback method is called when the user touch the image. The callback receive the page as a parameter in case you want to reuse the same callback for multiple pages.  
   ***bkColor*** (optional)  
   RGB Table. Color of the background. Usually defined when "bestFit" mode is used.  
 
@@ -181,6 +186,8 @@ Number. Width of the icon to create.
 Number. Height of the icon to create.  
 ***iconFileNameBaseDir***  (required)  
 Constant. Specifies the base directory where filename is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory. 
+***iconCloseCallback*** (optional)  
+Function. The callback method is called when the user touch the icon. The callback receive the page as a parameter in case you want to reuse the same callback for multiple pages.  
 ***
 
 **template = "custom"** (optional)  
