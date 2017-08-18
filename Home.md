@@ -3,7 +3,7 @@ The Dialog plugin is a [CoronaLabs plugin.](https://marketplace.coronalabs.com/p
 # Syntax
 local braintonikDialog = require "plugin.braintonik-dialog"
 
-# Functions
+# Dialog Functions
 [braintonikDialog.displayCarouselDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayCarouselDialog)   
 [braintonikDialog.displayPopupDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayPopupDialog)  
 [braintonikDialog.displayInfoDialog( options )](https://github.com/braintonik/dialogPlugIn/wiki/displayInfoDialog)  
@@ -12,6 +12,9 @@ local braintonikDialog = require "plugin.braintonik-dialog"
 [braintonikDialog.applyOptionsFromTemplate( options )](https://github.com/braintonik/dialogPlugIn/wiki/applyOptionsFromTemplate)  
 [braintonikDialog.addTransition( options )](https://github.com/braintonik/dialogPlugIn/wiki/addTransition)  
 [braintonikDialog.addBackgroundOptions( options )](https://github.com/braintonik/dialogPlugIn/wiki/addBackgroundOptions)  
+
+# Widget Functions
+[braintonikDialog.newUIButton( options )](https://github.com/braintonik/dialogPlugIn/wiki/newUIButton) 
 
 # Project Configuration
 
