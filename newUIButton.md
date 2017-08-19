@@ -99,7 +99,7 @@ RGBA color table. The color of the text when the button is in the selection stat
 **textDisColor** (optional)  
 RGBA color table. The color of the text when the button is in the disable state.  Default is the textColor.  
 
-### ICONPARAMETERS  
+### ICON PARAMETERS  
 
 Add an iconTable table that will contains the following parameters :
 
@@ -132,3 +132,35 @@ Number. Set the default width of your icon.
 
 **h** (required)  
 Number. Set the default height of your icon.  
+
+### GLASS PARAMETERS  (IN BETA)
+
+Create a glass effect for the button. This is currently in beta and only works for the rectangle button at this time.
+Add an glassTable table that will contains the following parameters :
+
+**xOffset** (optional)  
+Number. X offset to display the glass object.  Default is 0.  
+
+**yOffset** (optional)  
+Number. Y offset to display the glass object.  Default is 0.  
+
+**color or { 1,1,1,0.1 }
+RGBA color table. Color of the glass effect for the normal state.  Default is white with an high transparency.  
+
+**selColor** (optional)  
+RGBA color table. Color of the glass effect for the selection state.
+
+**disColor** (optional)  
+RGBA color table. Color of the glass effect for the disable state.    
+
+**gradientColor** (optional)  
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Gradient for the normal state of the button.  
+
+**gradientSelColor** (optional)  
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Gradient for the selection state of the button.  
+
+**gradientDisColor** (optional)  
+[GradientPaint](https://docs.coronalabs.com/api/type/GradientPaint/index.html). Gradient for the disablestate of the button.  
+
+**glassHeight** (optional)  
+Number. Specify the height of the glass effect. Default is half the button size.  
