@@ -33,6 +33,9 @@ Number. Specify the margin distance for the text and/or icon.  Default is 10.
 **spaceBetweenIconAndText** (optional)  
 Number. Specify the distance between the icon and the text if both are specified.  Default is 10.  
 
+**align** (optional)  
+String. Specify the type of alignment when the button contains both an icon and text. "left", "right", "center". Default is center.
+
 ### SHAPE PARAMETERS  
 
 **shape** (optional)  
@@ -66,7 +69,32 @@ Number. Size of the border of shape. Default is 0.
 RGBA color table. The color of the border when the button is in normal state.  
 
 **shapeSelBorderColor** (optional)  
-RGBA color table. The color of the border color when the button is in the selection state.  
+RGBA color table. The color of the border when the button is in the selection state.  
 
 **shapeDisBorderColor** (optional)  
-RGBA color table. The color of the border color when the button is in the disable state.  
+RGBA color table. The color of the border when the button is in the disable state.  
+
+### TEXT PARAMETERS  
+
+Add a textTable table that will contains the following parameters :
+
+**text** (require)  
+String. The text of the button for the normal state.  
+
+**textSel** (optional)  
+String.  The text of the button for the selected state.  
+
+**fontSize** (optional)  
+Number. Size of the font. Default is 12.
+
+**fontType** (optional)  
+String. Font used for the text.  Default is native.systemFont.  
+
+**textColor** (optional)  
+RGBA color table. The color of the text when the button is in normal state.  Default is white.  
+
+**textSelColor** (optional)  
+RGBA color table. The color of the text when the button is in the selection state. Default is the textColor.  
+
+**textDisColor** (optional)  
+RGBA color table. The color of the text when the button is in the disable state.  Default is the textColor.  
