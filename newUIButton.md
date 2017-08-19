@@ -1,4 +1,4 @@
-![Mockup](http://braintonik.com/wp-content/uploads/2017/08/uiButton1.jpg)
+![Mockup](http://braintonik.com/wp-content/uploads/2017/08/uiButton2.jpg)
 
 ### braintonikDialog.newUIButton( options )
 
