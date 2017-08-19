@@ -35,10 +35,10 @@ Number. Specify the distance between the icon and the text if both are specified
 **shape** (optional)  
 String. The type of shape to create ("rect", "roundedRect", "circle"). Default is "rect".  
 
-**shapeCornerRadius ** (optional)  
+**shapeCornerRadius** (optional)  
 Number. If the button shape is rounded rect, you can specify the corner radius. Default is 4.  
 
-**shapeBkColor ** (optional)  
+**shapeBkColor** (optional)  
 RGBA color table. The color of the border when the button is in normal state. Default color is black.  
 
 **shapeBkSelColor** (optional)  
