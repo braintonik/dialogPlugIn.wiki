@@ -12,6 +12,9 @@ GroupObject. Display group in which to insert the dialog object.
 **callBack** (required)  
 Function. Callback called when the user click on the button.  
 
+**scrollParent** (optional)  
+ScrollViewWidget. If you are adding the button in a Coronalabs ScrollViewWidget, then set the parameter so the user can still scroll when clicking on the button.  
+
 **x** (required)  
 Number. X position of the button.  
 
