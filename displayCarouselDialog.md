@@ -82,6 +82,9 @@ Number. The size of the button label in Corona content points.
 **buttonHandler** (optional)  
 Function. The callback method is called when the user touch the close button. The callback receive the page as a parameter so you know which page the user was on before closing.  
 
+**uiButton** (optional)  
+[uiButton](https://github.com/braintonik/dialogPlugIn/wiki/newUIButton).  You can provide a uiButton object to have a more complex button visual.  
+
 ### PAGE CALLBACK PARAMETERS         
 
 **managePageFct** (optional)  
