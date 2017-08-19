@@ -98,3 +98,37 @@ RGBA color table. The color of the text when the button is in the selection stat
 
 **textDisColor** (optional)  
 RGBA color table. The color of the text when the button is in the disable state.  Default is the textColor.  
+
+### ICONPARAMETERS  
+
+Add an iconTable table that will contains the following parameters :
+
+**icon** (required)  
+String. Name of the icon to create for the normal state. Specify the frame index if using an image sheet.  
+
+**iconSel** (optional)  
+String. Name of the icon to create for the selection state. Specify the frame index if using an image sheet.  
+
+**iconDis** (optional)  
+String. Name of the icon to create for the disable state. Specify the frame index if using an image sheet.  
+
+**iconSheet** (optional)  
+ImageSheet. Specify an image sheet if you icon are coming from it.  
+
+**baseDir** (optional)   
+Constant. Specifies the base directory where the file is located. Please look at Coronalab documentation for the name of the available constant. Default is system.ResourceDirectory.  
+
+**iconColor** (optional)  
+RGBA color table. Recolor the icon for the normal state.  
+
+**iconSelColor** (optional)  
+RGBA color table. Recolor the icon for the selection state.  
+
+**iconDisColor** (optional)  
+RGBA color table. Recolor the icon for the disable state.  
+
+**w** (required)  
+Number. Set the default width of your icon.  
+
+**h** (required)  
+Number. Set the default height of your icon.  
