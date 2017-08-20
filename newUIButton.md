@@ -167,17 +167,17 @@ Number. Specify the height of the glass effect. Default is half the button size.
 
 ### METHODS  
 
-**select( state )**  
-yourButtonInstance:select. Pass either TRUE or FALSE to select or deselect the button.  
+**yourButtonInstance:select( state )**  
+Pass either TRUE or FALSE to select or deselect the button.  
 
-**isSelected()**  
-yourButtonInstance:isSelected. Return TRUE if the button is SELECTED, otherwise FALSE.  
+**yourButtonInstance:isSelected()**  
+Return TRUE if the button is SELECTED, otherwise FALSE.  
 
-**disable( state )**  
-yourButtonInstance:disable. Pass either TRUE or FALSE to disable or enable the button. The button callback will not be called when the button is disable. 
+**yourButtonInstance:disable( state )**  
+Pass either TRUE or FALSE to disable or enable the button. The button callback will not be called when the button is disable. 
 
-**function isDisable()**  
-yourButtonInstance:isDisable. Return TRUE if the button is DISABLE, otherwise FALSE.  
+**yourButtonInstance:isDisable()**  
+Return TRUE if the button is DISABLE, otherwise FALSE.  
 
 ### EXAMPLE  
 
