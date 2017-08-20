@@ -164,3 +164,31 @@ RGBA color table. Color of the glass effect for the disable state.
 
 **glassHeight** (optional)  
 Number. Specify the height of the glass effect. Default is half the button size.  
+
+### METHODS  
+
+**select( state )**  
+yourButtonInstance:select. Pass either TRUE or FALSE to select or deselect the button.  
+
+**function isSelected()**  
+yourButtonInstance:isSelected. Return TRUE if the button is SELECTED, otherwise FALSE.  
+
+*function disable( state )**  
+yourButtonInstance:disable. Pass either TRUE or FALSE to disable or enable the button. The button callback will not be called when the button is disable. 
+
+**function isDisable()**  
+yourButtonInstance:isDisable. Return TRUE if the button is DISABLE, otherwise FALSE.  
+
+### EXAMPLE  
+
+    local options = {
+        callBack = buttonCallback,
+        x = 10,
+        y = 10,
+        w = 65,
+        h = 34,
+        ...
+    }
+    
+    local yourButtonInstance, error = braintonikDialog.newUIButton( options )
+    print( yourButtonInstance, error )
