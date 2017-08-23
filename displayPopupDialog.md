@@ -205,8 +205,6 @@ String. The new text to change the dialog message. WARNING. The dialog size was 
 
 ### EXAMPLE  
 
-### EXAMPLE  
-
     local options = {
         buttonHandler= buttonCallback,
         ...
