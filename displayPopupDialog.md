@@ -183,3 +183,35 @@ Function. Specifies the easing interpolation method. Default is easing.outExpo.
 
 **timeOut** (optional)  
 Number. The time of the transition. Default is 1000
+
+### EXAMPLE  
+
+    local options = {
+        buttonHandler= buttonCallback,
+        ...
+    }
+    
+    local error = braintonikDialog.displayPopupDialog( options )
+    print( error )
+
+
+# IN BETA  
+### braintonikDialog.displayPopupDialogEx( options )  
+
+Works like braintonikDialog.displayPopupDialog, except it offer one more method:  
+
+**yourDialogInstance:changeTextString** (optional)  
+String. The new text to change the dialog message. WARNING. The dialog size was calculated with the original size, make sure that if you use a much bigger new string to compensation at creation time with the proper dialog width and height.
+
+### EXAMPLE  
+
+### EXAMPLE  
+
+    local options = {
+        buttonHandler= buttonCallback,
+        ...
+    }
+    
+    local yourDialogInstance, error = braintonikDialog.displayPopupDialog( options )
+    print( yourDialogInstance, error )
+
