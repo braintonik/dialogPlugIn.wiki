@@ -15,6 +15,9 @@ Function. Callback called when the user click on the button.
 **scrollParent** (optional)  
 ScrollViewWidget. If you are adding the button in a Coronalabs ScrollViewWidget, then set the parameter so the user can still scroll when clicking on the button.  
 
+**id** (required)  
+Number/String/Table. This is the Id of the button you will received when touch. 
+
 **x** (required)  
 Number. X position of the button.  
 
