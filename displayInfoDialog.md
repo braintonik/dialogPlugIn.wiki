@@ -105,6 +105,9 @@ Boolean. If true the icon will be displayed at the half top of the dialog.
 **titleString** (optional)  
 String. Text for the title.
 
+***titleAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
+
 **titleFont** (required)  
 String. Font used for the title.
 
@@ -118,6 +121,9 @@ RGBA color table. -- Default color is {0,0,0,1}
 
 **textString** (required)  
 String. Text for the message to display.
+
+***textAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
 
 **textFont** (required)  
 String. Font used for the text
