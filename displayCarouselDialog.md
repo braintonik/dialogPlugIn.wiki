@@ -136,8 +136,12 @@ Function. The callback method is called when the user touch the image. The callb
 This template display a title and text.  
 ***title***  (required)  
 String. The title.  
+***titleAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
 ***text***  (required)  
 String. The text.  
+***textAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
 ***titlePHeight***  (optional)  
 Number. The percentage ratio to used for the title area.  
 ***titleFont***  (required)  
@@ -161,8 +165,12 @@ Number. Padding to used around the carousel page.
 This template display an icon (top), a title and then a text.
 ***title***  (required)  
 String. The title.  
+***titleAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
 ***text***  (required)  
 String. The text.  
+***textAlign*** (optional)  
+String. Either "left" or "center". Default is ""center.  
 ***titlePHeight***  (optional)  
 Number. The percentage ratio to used for the title area.  
 ***titleFont***  (required)  
