@@ -143,7 +143,7 @@ RGBA color table. The color of the text. Default is white.
 ***text***  (required)  
 String. The text.  
 ***textAlign*** (optional)  
-String. Either "left" or "center". Default is ""center.
+String. Either "left" or "center". Default is ""center.  
 ***textColor*** (optional)   
 RGBA color table. The color of the text. Default is white.    
 ***titlePHeight***  (optional)  
