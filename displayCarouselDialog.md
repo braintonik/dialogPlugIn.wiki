@@ -138,10 +138,14 @@ This template display a title and text.
 String. The title.  
 ***titleAlign*** (optional)  
 String. Either "left" or "center". Default is ""center.  
+***titleColor*** (optional)   
+RGBA color table. The color of the text. Default is white.  
 ***text***  (required)  
 String. The text.  
 ***textAlign*** (optional)  
-String. Either "left" or "center". Default is ""center.  
+String. Either "left" or "center". Default is ""center.
+***textColor*** (optional)   
+RGBA color table. The color of the text. Default is white.    
 ***titlePHeight***  (optional)  
 Number. The percentage ratio to used for the title area.  
 ***titleFont***  (required)  
@@ -167,10 +171,14 @@ This template display an icon (top), a title and then a text.
 String. The title.  
 ***titleAlign*** (optional)  
 String. Either "left" or "center". Default is ""center.  
+***titleColor*** (optional)   
+RGBA color table. The color of the text. Default is white.  
 ***text***  (required)  
 String. The text.  
 ***textAlign*** (optional)  
 String. Either "left" or "center". Default is ""center.  
+***textColor*** (optional)   
+RGBA color table. The color of the text. Default is white.  
 ***titlePHeight***  (optional)  
 Number. The percentage ratio to used for the title area.  
 ***titleFont***  (required)  
