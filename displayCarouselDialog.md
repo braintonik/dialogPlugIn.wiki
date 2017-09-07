@@ -39,6 +39,9 @@ Boolean. If TRUE, the user will be able to close the carousel by clicking outsid
 **bkColor** (optional)  
 RGBA color table. The background color of the carousel background. Default color is black. 
 
+**defaultPage** (optional)  
+Number. Specify the default page to show when displaying the carousel. Default page is 1.  
+
 ### PAGE DOTS PARAMETERS  
 
 **dotCircleSize** (optional)  
